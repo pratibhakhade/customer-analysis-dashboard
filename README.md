@@ -33,6 +33,3 @@ Python, SQL and Power BI.
 - SQL queries and analysis
 - Data visualization
 - Business insights
-
-## Author
-MCA Student | Aspiring Data Analyst
